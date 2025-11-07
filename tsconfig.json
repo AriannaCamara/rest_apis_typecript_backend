@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./src",
+
+    // 🧩 Librerías base + DOM para evitar el error de CanvasRenderingContext2D
+    "lib": ["ESNext", "DOM"],
+
+    // 🎯 Target moderno compatible con Node
+    "target": "ESNext",
+
+    // 📦 Configuración del sistema de módulos (ideal para Node + TS actual)
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+
+    // ⚙️ Decoradores (para Sequelize)
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+
+    // ✅ Compatibilidad y tipado
+    "esModuleInterop": true,
+    "declaration": true,
+    "strict": false,
+    "sourceMap": true,
+
+    // 🚀 Evita errores en librerías externas como fontkit
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["src/**/*.test.ts"]
+}
